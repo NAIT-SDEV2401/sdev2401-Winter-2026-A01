@@ -1,5 +1,7 @@
 # Intro to Django and Backend Web Development fundamentals
 
+Some small change
+
 In this example we'll be continuing the example from last class but we'll be going over concepts that we'll go into more detail throughout the course.
 
 ## Steps
